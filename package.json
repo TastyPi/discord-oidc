@@ -32,7 +32,7 @@
     "nock": "^15.0.7",
     "openid-client": "^6.9.1",
     "prettier": "^3.10.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "type-fest": "^6.0.3",
     "typescript": "^7.0.2"
   }
